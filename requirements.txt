@@ -1,0 +1,15 @@
+langgraph
+langchain
+langchain-google-genai
+sentence-transformers
+faiss-cpu
+pydantic
+python-dotenv
+requests
+rich
+pytest
+langsmith
+langchain-groq
+google-auth
+google-auth-oauthlib
+google-api-python-client
